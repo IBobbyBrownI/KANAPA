@@ -1,0 +1,142 @@
+﻿<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KANAPA — семейное производство мягкой мебели на заказ в Беларуси.">
+<title>KANAPA — кровати и диваны на заказ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<div class="reading-progress" aria-hidden="true"></div>
+<header>
+  <a class="brand" href="#" aria-label="KANAPA, главная">KANAPA<span>.</span></a>
+  <nav aria-label="Основная навигация"><a href="#collection">Коллекция</a><a href="#studio">О производстве</a><a href="#showroom">Шоурум</a></nav>
+  <button class="button light" data-request>Узнать стоимость</button>
+  <details class="menu"><summary>Меню</summary><a href="#collection">Коллекция</a><a href="#studio">О производстве</a><a href="#showroom">Шоурум</a></details>
+</header>
+<main>
+  <section class="hero">
+    <div class="intro">
+      <p class="eyebrow">Семейное производство · Беларусь</p>
+      <h1>Кровати и диваны<br> на заказ</h1>
+      <p>Мягкая мебель с вашим характером. Подберём форму, ткань и цвет под ваш интерьер.</p>
+      <a class="button light" href="#collection">Смотреть коллекцию</a>
+    </div>
+    <figure><img src="assets/volna.jpg" width="1536" height="1024" fetchpriority="high" alt="Визуализация светлой кровати с волнообразным изголовьем"><figcaption>Кровать «Волна» · временная визуализация</figcaption></figure>
+  </section>
+  <aside class="facts" aria-label="Производство и доставка"><span>Изготовление за 30–45 дней</span><span>Шоурум в Минске</span><span>Доставка по Беларуси, в Москву и Санкт-Петербург</span></aside>
+  <section id="collection" class="collection">
+    <div class="catalog-heading" data-reveal>
+      <div><p class="eyebrow">KANAPA · Мебель на заказ</p><h2>Каталог</h2></div>
+      <p>От мягких кроватей до выразительных деталей. Выберите модель и рассмотрите её ближе.</p>
+    </div>
+    <div class="catalog-toolbar">
+      <div class="catalog-filters" role="group" aria-label="Категории мебели">
+        <button type="button" data-filter="all" aria-pressed="true">Все модели</button>
+        <button type="button" data-filter="beds" aria-pressed="false">Кровати</button>
+        <button type="button" data-filter="sofas" aria-pressed="false">Диваны</button>
+        <button type="button" data-filter="poufs" aria-pressed="false">Пуфы</button>
+        <button type="button" data-filter="headboards" aria-pressed="false">Изголовья</button>
+      </div>
+      <p id="catalog-count" aria-live="polite">9 позиций</p>
+    </div>
+    <div class="catalog-grid">
+      <article id="volna" class="catalog-card catalog-feature" data-category="beds" data-model="Волна">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть кровать Волна"><img src="assets/volna.jpg" loading="lazy" alt="Визуализация кровати с волнообразным изголовьем"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Кровать</p><h3>«Волна»</h3><p class="model-description">Мягкая кровать с волнообразным изголовьем и контрастным кантом. Подойдёт для средней или просторной спальни, где изголовье видно от входа. Для компактной комнаты сначала измерьте проход по обе стороны кровати и уточните внешний габарит короба.</p><dl class="model-specs"><div><dt>Обивка</dt><dd>Ткань и цвет канта на выбор</dd></div><div><dt>Хранение</dt><dd>Ниша с тканевой обшивкой</dd></div><div><dt>Конструкция</dt><dd>Съёмный чехол, разборный короб</dd></div><div><dt>Пример обивки</dt><dd>Букле для фактурного акцента или гладкий велюр для более ровного цвета</dd></div></dl></div>
+      </article>
+      <article id="zefir" class="catalog-card" data-category="sofas" data-model="Зефир">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть диван Зефир"><img src="assets/sofa.jpg" loading="lazy" alt="Визуализация мягкого дивана"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Диван</p><h3>«Зефир»</h3><p class="model-description">Диван с раскладным механизмом для гостиной. Подойдёт для гостиной, которая иногда служит гостевой спальней. В небольшой комнате проверьте, сколько места останется перед диваном после раскладывания. Нишу удобно использовать для пледа и постельного белья.</p><dl class="model-specs"><div><dt>Обивка</dt><dd>Ткань на выбор</dd></div><div><dt>Хранение</dt><dd>Встроенная ниша</dd></div><div><dt>Пример обивки</dt><dd>Плотная рогожка для заметной фактуры или гладкая ткань для спокойной палитры</dd></div></dl></div>
+      </article>
+      <article id="trino" class="catalog-card" data-category="poufs" data-model="ТРИНО">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть пуф ТРИНО"><img src="assets/pouf.jpg" loading="lazy" alt="Визуализация бордового пуфа"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Пуф</p><h3>«ТРИНО»</h3><p class="model-description">Мягкий пуф для спальни или гостиной. Подойдёт для небольшой прихожей, гардеробной или пространства рядом с креслом. Три ножки оставляют силуэт визуально лёгким. Перед заказом сопоставьте высоту пуфа с мебелью, рядом с которой он будет стоять.</p><dl class="model-specs"><div><dt>Конструкция</dt><dd>Три ножки</dd></div><div><dt>Доступность</dt><dd>Под заказ</dd></div><div><dt>Пример обивки</dt><dd>Однотонный велюр для цветового акцента</dd></div></dl></div>
+      </article>
+      <article id="headboard" class="catalog-card catalog-feature" data-category="headboards" data-model="Фигурное изголовье">
+        <button class="catalog-photo headboard-photo" type="button" aria-label="Рассмотреть фигурное изголовье"><img src="assets/volna.jpg" loading="lazy" alt="Визуализация фигурного изголовья с контрастным кантом"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Изголовье</p><h3>Фигурное изголовье</h3><p class="model-description">От классических силуэтов до современных и ярких вариантов. В небольшой спальне фигурное изголовье может заменить декор над кроватью. В просторной комнате его форму можно подчеркнуть симметричными светильниками. Размер и способ крепления стоит обсудить до заказа.</p><dl class="model-specs"><div><dt>Варианты</dt><dd>Форма и оттенок на выбор</dd></div><div><dt>Комплектация</dt><dd>Отдельно или вместе с кроватью</dd></div><div><dt>Пример обивки</dt><dd>Гладкая ткань подчеркнёт контур, фактурная добавит глубины</dd></div></dl></div>
+      </article>
+      <article id="velvet" class="catalog-card catalog-feature" data-category="beds" data-model="Кровать с винтажным кантом">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть кровать с винтажным кантом"><img src="assets/velvet.jpg" loading="lazy" alt="Визуализация кровати с мягкой обивкой и светлым кантом"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Кровать</p><h3>Кровать с винтажным кантом</h3><p class="model-description">Мягкий велюр и выразительный кант по контуру изголовья. Хорошо смотрится в спальне, где кровать задаёт палитру всей комнаты. В небольшом помещении можно выбрать близкие оттенки велюра и канта, а в просторном сделать окантовку контрастной.</p><dl class="model-specs"><div><dt>Обивка</dt><dd>Велюр</dd></div><div><dt>Варианты цвета</dt><dd>Более 300 сочетаний по данным KANAPA</dd></div><div><dt>Пример обивки</dt><dd>Тёплый оливковый велюр со светлым кантом</dd></div></dl></div>
+      </article>
+      <article id="peshka" class="catalog-card" data-category="poufs" data-model="Пешка">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть пуф Пешка"><img src="assets/peshka.jpg" loading="lazy" alt="Визуализация скульптурного пуфа"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Пуф</p><h3>«Пешка»</h3><p class="model-description">Акцентный пуф для интерьера, в котором хочется добавить цвета или необычную фактуру. Подойдёт для зоны у кресла, у окна или рядом с туалетным столиком. В нейтральном интерьере насыщенный цвет станет акцентом, а в комнате с яркими деталями его можно связать с цветом штор или ковра.</p><dl class="model-specs"><div><dt>Обивка</dt><dd>Цвет и фактуру можно обсудить при заказе</dd></div><div><dt>Пример обивки</dt><dd>Терракотовая обивка или ткань с выраженным переплетением</dd></div></dl></div>
+      </article>
+      <article id="kids" class="catalog-card" data-category="beds" data-model="Детская кровать">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть детскую кровать"><img src="assets/kids.jpg" loading="lazy" alt="Визуализация голубой детской кровати"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Детская кровать</p><h3>Детская кровать</h3><p class="model-description">Вариант для детской, где важно оставить место для игры и хранения. Перед выбором сравните внешний размер кровати с нишей, положением двери и свободным проходом.</p><dl class="model-specs"><div><dt>Подойдёт для</dt><dd>Компактной детской</dd></div><div><dt>Пример обивки</dt><dd>Мягкая однотонная ткань приглушённого голубого цвета</dd></div><div><dt>Уточнить</dt><dd>Габариты, конструкцию и варианты обивки</dd></div></dl></div>
+      </article>
+      <article id="soft-bed" class="catalog-card" data-category="beds" data-model="Кровать с объёмным коробом">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть кровать с объёмным коробом"><img src="assets/cloud.jpg" loading="lazy" alt="Визуализация кровати с объёмным мягким коробом"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Кровать</p><h3>Кровать с объёмным коробом</h3><p class="model-description">KANAPA описывает эту модель как особенно мягкую благодаря объёмному коробу и большому количеству наполнителя. Лучше всего её пропорции читаются в просторной спальне. Для небольшой комнаты сначала уточните наружные габариты.</p><dl class="model-specs"><div><dt>Конструкция</dt><dd>Мягкий объёмный короб</dd></div><div><dt>Пример обивки</dt><dd>Светлая матовая ткань с заметной фактурой</dd></div></dl></div>
+      </article>
+      <article id="classic" class="catalog-card" data-category="headboards" data-model="Классическое изголовье">
+        <button class="catalog-photo" type="button" aria-label="Рассмотреть классическое изголовье"><img src="assets/classic.jpg" loading="lazy" alt="Визуализация классического изголовья"><span>Рассмотреть</span></button>
+        <div class="catalog-card-copy"><p class="eyebrow">Изголовье</p><h3>Классическое изголовье</h3><p class="model-description">Мягкое изголовье для спальни с классическими деталями. Округлый силуэт хорошо сочетается с симметричными тумбами. В компактной спальне стоит заранее сверить ширину изголовья с розетками и светильниками.</p><dl class="model-specs"><div><dt>Пример обивки</dt><dd>Приглушённая розовая ткань с контрастной окантовкой</dd></div><div><dt>Уточнить</dt><dd>Ширину, высоту и крепление</dd></div></dl></div>
+      </article>
+    </div>
+    <p class="demo-note catalog-note">Изображения временные. Размеры, комплектацию и стоимость уточняйте при заказе.</p>
+  </section>
+  <section id="studio" class="studio">
+    <div data-reveal><p class="eyebrow">О производстве</p><h2>Дело, которое<br>начал отец</h2></div>
+    <div><p>Более двух десятилетий назад отец основал мебельное производство. Сегодня мы работаем всей семьёй и изготавливаем мягкую мебель на заказ в Беларуси.</p>
+    <p>Любим экспериментировать с формой изголовий, цветами и фактурами. Можно заказать кровать целиком или выбрать фигурное изголовье отдельно и подобрать его форму и оттенок под спальню.</p>
+    <a class="text-button" href="https://www.instagram.com/kanapa_kut/reel/DIQfH18NpIZ/">Познакомиться с семьёй</a></div>
+  </section>
+  <section class="order">
+    <div class="section-heading" data-reveal><p class="eyebrow">Мебель на заказ</p><h2>От идеи до дома</h2></div>
+    <ol>
+      <li><h3>Выберите модель</h3><p>Посмотрите коллекцию или покажите нам интерьер и понравившиеся примеры.</p></li>
+      <li><h3>Подберите ткань</h3><p>Обсудим размер и сочетание цветов. Стоимость рассчитывается с учётом выбранной комплектации.</p></li>
+      <li><h3>Согласуйте доставку</h3><p>Изготовление занимает 30–45 дней. Доставляем по Беларуси, в Москву и Санкт-Петербург.</p></li>
+    </ol>
+  </section>
+  <section id="showroom" class="showroom">
+    <div data-reveal><p class="eyebrow">Шоурум в Минске</p><h2>Мебель вживую</h2></div>
+    <div><p>В шоуруме можно рассмотреть форму кроватей и диванов и потрогать обивку.</p><address>ул. Матусевича, 35, 3-й этаж</address><a class="text-button" href="https://www.instagram.com/kanapa_kut/reel/DcytjRbt3F6/">Посмотреть обзор шоурума</a></div>
+  </section>
+  <section class="faq">
+    <div data-reveal><p class="eyebrow">Перед заказом</p><h2>Частые вопросы</h2></div>
+    <div>
+      <details><summary>Как понять, поместится ли мебель?</summary><p>Измерьте свободную стену и проходы вокруг мебели. Для кровати сравните внешний габарит с размером спального места, а для раскладного дивана проверьте глубину в разложенном виде.</p></details>
+      <details><summary>Можно ли выбрать цвет и ткань?</summary><p>Для моделей с выбором обивки обсудите оттенок, фактуру и цвет канта с KANAPA. Можно приложить к заявке ссылку на понравившийся интерьер. Примеры тканей в каталоге помогают выбрать направление.</p></details>
+      <details><summary>Можно ли посмотреть мебель перед заказом?</summary><p>Да, в шоуруме KANAPA в Минске на ул. Матусевича, 35, третий этаж. Если хотите увидеть конкретную модель, уточните её наличие перед визитом.</p></details>
+    </div>
+  </section>
+  <section class="closing"><h2>Подберём вариант для вашего дома</h2><button class="button" data-request>Узнать стоимость</button></section>
+</main>
+<footer>
+  <a class="brand" href="#">KANAPA<span>.</span></a>
+  <div><h2>Коллекция</h2><a href="#volna">Кровать «Волна»</a><a href="#zefir">Диван «Зефир»</a><a href="#trino">Пуф «ТРИНО»</a></div>
+  <div><h2>Заказ</h2><a href="#studio">О производстве</a><button class="text-button" data-request>Запросить расчёт</button></div>
+  <div><h2>Шоурум</h2><address>Минск, ул. Матусевича, 35<br>3-й этаж</address><a href="https://www.instagram.com/kanapa_kut/">Instagram</a></div>
+</footer>
+<dialog id="model-view" aria-labelledby="model-title">
+  <button class="close" type="button" aria-label="Закрыть">×</button>
+  <div class="model-view-photo"><img alt=""></div>
+  <div class="model-view-copy">
+    <p class="eyebrow"></p><h2 id="model-title"></h2><p class="model-view-description"></p><div class="model-view-specs"></div>
+    <button class="text-button" type="button" id="detail" aria-pressed="false">Увеличить изображение</button>
+    <button class="button" type="button" data-request>Узнать стоимость</button>
+    <p class="demo-note">Временная визуализация</p>
+  </div>
+</dialog>
+<dialog id="request" aria-labelledby="request-title">
+  <button class="close" type="button" aria-label="Закрыть">×</button>
+  <h2 id="request-title">Узнать стоимость</h2>
+  <form>
+    <label>Модель<select name="model"><option value="">Ещё не выбрал</option><option>Волна</option><option>Зефир</option><option>ТРИНО</option><option>Фигурное изголовье</option><option>Кровать с винтажным кантом</option><option>Пешка</option><option>Детская кровать</option><option>Кровать с объёмным коробом</option><option>Классическое изголовье</option><option>Другая модель</option></select></label>
+    <label>Имя<input name="name" required autocomplete="name"></label>
+    <label>Телефон <small>Беларусь или Россия</small><input name="phone" type="tel" required autocomplete="tel" placeholder="+375 29 123-45-67"></label>
+    <label>Размер <small>необязательно</small><input name="size" placeholder="Например, 180 × 200 см"></label>
+    <label>Ссылка на референс <small>необязательно</small><input name="reference" type="url" placeholder="https://"></label>
+    <button class="button">Отправить заявку</button>
+    <p class="demo-note">Демо-форма. Данные остаются в браузере.</p>
+  </form>
+  <div id="confirmation" hidden><p role="status">Демо-заявка заполнена. В рабочей версии она поступит в KANAPA.</p><button class="button" type="button" data-done>Готово</button></div>
+</dialog>
+
+
